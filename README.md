@@ -6,7 +6,13 @@ WebAssembly bindings for the [Ziren](https://github.com/ProjectZKM/Ziren) verifi
 
 This package is a fork of [ziren-wasm-verifier](https://github.com/ProjectZKM/ziren-wasm-verifier) by ProjectZKM. It has been modified and published to perform proof verification in-browser on Ethproofs. The WASM wrapper exposes the `zkm-verifier` crate's STARK, Groth16 and Plonk verifiers to web browsers and Node.js.
 
-Version `0.2.x` verifies proofs generated with Ziren `v2.x`. Proofs from Ziren `v1.x` require `0.1.x`.
+Each release line verifies proofs from one Ziren version, because Ziren's proof format changes between versions:
+
+| Package version | Ziren version |
+| --- | --- |
+| `0.3.x` | `v2.1.x` |
+| `0.2.x` | `v2.0.x` |
+| `0.1.x` | `v1.x` |
 
 ## Usage
 
