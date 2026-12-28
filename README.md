@@ -10,6 +10,7 @@ Each release line verifies proofs from one Ziren version, because Ziren's proof 
 
 | Package version | Ziren version |
 | --- | --- |
+| `0.4.x` | `v2.2.1` (v2.2.0 proofs are not supported) |
 | `0.3.x` | `v2.1.x` |
 | `0.2.x` | `v2.0.x` |
 | `0.1.x` | `v1.x` |
